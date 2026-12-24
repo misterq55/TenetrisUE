@@ -102,3 +102,6 @@ Plugins/**/Intermediate/*
 
 # Third-party reference documents
 *.pdf
+
+# JetBrains RiderLink plugin
+Plugins/Developer/RiderLink/
